@@ -1,12 +1,8 @@
 import { useState } from "react";
 
-const projects = [
- 
-];
 
 export default function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [activeProject, setActiveProject] = useState(0);
 
   return (
     <div className="min-h-screen bg-gray-50 font-serif text-gray-900">
@@ -112,10 +108,10 @@ export default function HomePage() {
             Sadikshya Shrestha
           </a>
 
-          {/* Desktop right links */}
+          {/* Desktop right links */} 
           <div className="hidden md:flex items-center gap-6">
             {/* <a href="#about" className="nav-link">About</a> */}
-            <a href="https://www.linkedin.com/in/sadikshya-shrestha-78a30a205" className="nav-link text-xs">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/shresthasadikshya" className="nav-link text-xs">LinkedIn</a>
             <a href="https://github.com/Sadikshya19/" className="nav-link text-xs">GitHub</a>
           </div>
 
@@ -135,7 +131,8 @@ export default function HomePage() {
         {menuOpen && (
           <div className="md:hidden bg-gray-50 border-t border-gray-100 px-6 py-4 flex flex-col gap-4">
             <a href="#" className="nav-link active" onClick={() => setMenuOpen(false)}>About</a>
-            <a href="https://www.linkedin.com/in/sadikshya-shrestha-78a30a205" className="nav-link text-xs">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/shresthasadikshya" className="nav-link text-xs">LinkedIn</a>
+            <a href="https://github.com/Sadikshya19/" className="nav-link text-xs">GitHub</a>
           </div>
         )}
       </nav>
@@ -164,7 +161,8 @@ export default function HomePage() {
   <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
     <path strokeWidth="2" d="M21 8l-9 6-9-6M3 6h18v12H3z" />
   </svg>
-  <div className="text-base">sadikshya12b@gmail.com</div>
+  <a href="mailto:sadikshya12b@gmail.com" className="nav-link text-xs">sadikshya12b@gmail.com</a>
+
 </div>
     </div>
     </div>
