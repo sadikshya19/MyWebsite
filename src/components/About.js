@@ -161,7 +161,7 @@ export default function HomePage() {
   <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
     <path strokeWidth="2" d="M21 8l-9 6-9-6M3 6h18v12H3z" />
   </svg>
-  <a href="mailto:sadikshya12b@gmail.com" className="nav-link text-xs">sadikshya12b@gmail.com</a>
+  <a href="mailto:shrestha.sadikshya2026@gmail.com" className="nav-link text-xs">shrestha.sadikshya2026@gmail.com</a>
 
 </div>
     </div>
